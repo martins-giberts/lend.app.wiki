@@ -24,5 +24,5 @@
 * npm install
 * bower install
 
-After shiese steps, app should be up and running
+After these steps, app should be up and running
  
